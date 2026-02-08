@@ -1,0 +1,7 @@
+{
+  "name": "AkoAI Mini",
+  "description": "A sleek, responsive AI companion powered by Gemini, featuring a glassmorphism design and multi-modal capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
